@@ -1,0 +1,1 @@
+- Config is now reloaded, when the file changes. And the output file is changed as the config is set.
