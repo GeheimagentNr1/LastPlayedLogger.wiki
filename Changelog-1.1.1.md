@@ -1,0 +1,1 @@
+- Bugfix: Config was sometimes reset to default on server start
