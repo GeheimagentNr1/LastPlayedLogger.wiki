@@ -1,0 +1,2 @@
+- Users logging in are not added to the spreadsheet
+- For Users already added to the spreadsheet only the date is changed
