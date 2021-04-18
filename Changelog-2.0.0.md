@@ -1,0 +1,2 @@
+- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "mumbleintegration.toml" to "mumbleintegration-server.toml"
+- Updated mod metadata
