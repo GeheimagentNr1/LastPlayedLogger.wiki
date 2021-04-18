@@ -1,2 +1,2 @@
-- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "mumbleintegration.toml" to "mumbleintegration-server.toml"
+- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "last_played_logger.toml" to "last_played_logger-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
 - Updated mod metadata
