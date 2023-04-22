@@ -1,7 +1,7 @@
 Welcome to the Last Played Logger wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/last-played-logger).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/last-played-logger) and [Modrinth](https://modrinth.com/mod/last-played-logger).  
 
 ## Versions
 * [[1.X.X]]
